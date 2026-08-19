@@ -1,227 +1,499 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BlogTech — Navbar</title>
+
+  <title>BlogTech</title>
 
   <!-- Arquivos CSS -->
   <link rel="stylesheet" href="./css/style.css">
   <link rel="stylesheet" href="./css/hero.css">
-  <link rel="stylesheet" href="./css/footer.css">
   <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/sidebar.css">
+  <link rel="stylesheet" href="./css/footer.css">
 
   <!-- Fontes -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet"
+  >
 </head>
 
 <body>
 
-  <!-- Cabeçalho -->
+  <!-- =========================
+       CABEÇALHO
+  ========================== -->
+
   <header class="site-header">
+
     <nav class="nav-inner">
 
       <!-- Logo -->
-      <a href="#" class="nav-logo">BlogTech</a>
+      <a href="./index.html" class="nav-logo">
+        BlogTech
+      </a>
 
       <!-- Menu -->
       <ul class="nav-links">
-        <li><a href="#">Início</a></li>
-        <li><a href="#">Artigos</a></li>
-        <li><a href="#">Sobre</a></li>
+        <li>
+          <a href="#inicio">Início</a>
+        </li>
+
+        <li>
+          <a href="#artigos">Artigos</a>
+        </li>
+
+        <li>
+          <a href="#sobre">Sobre</a>
+        </li>
       </ul>
 
-      <!-- Botões -->
+      <!-- Ações -->
       <div class="nav-actions">
-        <a href="#" class="btn-entrar">Entrar</a>
 
-        <button class="btn-search">
-          <span class="material-symbols-outlined">search</span>
+        <a href="#" class="btn-entrar">
+          Entrar
+        </a>
+
+        <button
+          type="button"
+          class="btn-search"
+          aria-label="Pesquisar"
+        >
+          <span class="material-symbols-outlined">
+            search
+          </span>
         </button>
+
       </div>
 
       <!-- Botão Menu Mobile -->
-      <button class="btn-hamburguer">
-        <span class="material-symbols-outlined">menu</span>
+      <button
+        type="button"
+        class="btn-hamburguer"
+        aria-label="Abrir menu"
+      >
+        <span class="material-symbols-outlined">
+          menu
+        </span>
       </button>
 
     </nav>
+
   </header>
 
-  <!-- Hero -->
+
+  <!-- =========================
+       CONTEÚDO PRINCIPAL
+  ========================== -->
+
   <main>
+
+    <!-- HERO -->
+
     <section class="hero-section" id="inicio">
+
       <div class="hero-container">
 
         <div class="hero-titulo-wrapper">
-          <h1 class="hero-titulo">Bem-vindo ao Nosso Blog</h1>
+
+          <h1 class="hero-titulo">
+            Bem-vindo ao Nosso Blog
+          </h1>
+
         </div>
 
         <div class="hero-stats">
 
           <div class="stat-item">
-            <span class="stat-valor">500 Comentários</span>
-            <span class="stat-descricao">Interação ativa</span>
+
+            <span class="stat-valor">
+              500 Comentários
+            </span>
+
+            <span class="stat-descricao">
+              Interação ativa
+            </span>
+
           </div>
 
           <div class="stat-item">
-            <span class="stat-valor">10k Visualizações</span>
-            <span class="stat-descricao">Alcance global</span>
+
+            <span class="stat-valor">
+              10k Visualizações
+            </span>
+
+            <span class="stat-descricao">
+              Alcance global
+            </span>
+
           </div>
 
         </div>
+
       </div>
+
     </section>
 
-    <section class="main-section">
+
+    <!-- =========================
+         ARTIGOS + SIDEBAR
+    ========================== -->
+
+    <section class="main-section" id="artigos">
+
       <div class="content-container">
 
-        <!-- grade de artigos -->
+        <!-- =========================
+             ARTIGOS
+        ========================== -->
+
         <div class="posts-container">
 
-          <article class="post-card">
-            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwisatamuda.com%2Fwp-content%2Fuploads%2F2018%2F05%2F6-Gardens-by-the-Bay-Gambar-dan-Foto-Tempat-Wisata-Terbaik-di-Singapura.jpg&f=1&nofb=1&ipt=b635836af3c5f0d7982c8e056d415c66233b2ee7e124917e8316771889981988" alt="Vista deslumbrante de Singapura">
-
-            <div class="post-content">
-              <span class="post-date">14/10/2025</span>
-              <h2>Singapura</h2>
-              <p>Vista deslumbrante, e a mais conhecida, de Singapura.</p>
-
-              <a href="">Leia Mais</a>
-            </div>
-            </article>
-
+          <!-- Artigo 1 -->
 
           <article class="post-card">
-            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fdutchreview.com%2Fwp-content%2Fuploads%2Fcanals-of-amsterdam.jpg&f=1&nofb=1&ipt=183dd35e2ef7f41cdbe9a7125d5f1cc67b1a945611f571e3803eb263fa6c1b9d" alt="Vista deslumbrante de Singapura">
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwisatamuda.com%2Fwp-content%2Fuploads%2F2018%2F05%2F6-Gardens-by-the-Bay-Gambar-dan-Foto-Tempat-Wisata-Terbaik-di-Singapura.jpg&f=1&nofb=1&ipt=b635836af3c5f0d7982c8e056d415c66233b2ee7e124917e8316771889981988"
+              alt="Vista do Gardens by the Bay em Singapura"
+            >
 
             <div class="post-content">
-              <span class="post-date">14/10/2022</span>
-              <h2>Amsterdam</h2>
-              <p>Amsterdam: a cidade das flores.</p>
 
-              <a href="">Leia Mais</a>
+              <span class="post-date">
+                14/10/2025
+              </span>
+
+              <h2>
+                Singapura
+              </h2>
+
+              <p>
+                Vista deslumbrante, e a mais conhecida,
+                de Singapura.
+              </p>
+
+              <a href="#">
+                Leia Mais
+              </a>
+
             </div>
 
           </article>
 
-            <article class="post-card">
-            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fconteudo.imguol.com.br%2Fblogsbol%2F2%2F2021%2F01%2F101687066_montaa1.jpg&f=1&nofb=1&ipt=6ee5872c8f7c8549312b7fff4d213ea435aa1aaa78f10deb7c9c5ef32d2df184" alt="Vista deslumbrante de Singapura">
+
+          <!-- Artigo 2 -->
+
+          <article class="post-card">
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fdutchreview.com%2Fwp-content%2Fuploads%2Fcanals-of-amsterdam.jpg&f=1&nofb=1&ipt=183dd35e2ef7f41cdbe9a7125d5f1cc67b1a945611f571e3803eb263fa6c1b9d"
+              alt="Canais de Amsterdam"
+            >
 
             <div class="post-content">
-              <span class="post-date">14/10/2021</span>
-              <h2>Peru</h2>
-              <p>Arco-Íris na terra, Peru.</p>
 
-              <a href="">Leia Mais</a>
+              <span class="post-date">
+                14/10/2022
+              </span>
+
+              <h2>
+                Amsterdam
+              </h2>
+
+              <p>
+                Amsterdam: a cidade das flores.
+              </p>
+
+              <a href="#">
+                Leia Mais
+              </a>
+
             </div>
 
           </article>
 
-            <article class="post-card">
-            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb4%2F75%2F95%2Fb47595374d99497970212faee91c927a.jpg&f=1&nofb=1&ipt=449ab45cb5d89ea193cea060ac0fc5b7a206be33f350ae4af6ed25eef61daa17" alt="Vista deslumbrante de Singapura">
+
+          <!-- Artigo 3 -->
+
+          <article class="post-card">
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fconteudo.imguol.com.br%2Fblogsbol%2F2%2F2021%2F01%2F101687066_montaa1.jpg&f=1&nofb=1&ipt=6ee5872c8f7c8549312b7fff4d213ea435aa1aaa78f10deb7c9c5ef32d2df184"
+              alt="Paisagem montanhosa no Peru"
+            >
 
             <div class="post-content">
-              <span class="post-date">14/10/2021</span>
-              <h2>Japão</h2>
-              <p>Monte Fuji: ponto referência do Japão.</p>
 
-              <a href="">Leia Mais</a>
+              <span class="post-date">
+                14/10/2021
+              </span>
+
+              <h2>
+                Peru
+              </h2>
+
+              <p>
+                Arco-Íris na terra, Peru.
+              </p>
+
+              <a href="#">
+                Leia Mais
+              </a>
+
             </div>
 
           </article>
 
-           <article class="post-card">
-            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.almadeviajante.com%2Fwp-content%2Fuploads%2Filhas-lofoten-noruega.jpg&f=1&nofb=1&ipt=b273a4e51168a72f482ea763a91f3700799d6dd97ab3693bc3e490f21d0ec8b6" alt="Vista deslumbrante de Singapura">
+
+          <!-- Artigo 4 -->
+
+          <article class="post-card">
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb4%2F75%2F95%2Fb47595374d99497970212faee91c927a.jpg&f=1&nofb=1&ipt=449ab45cb5d89ea193cea060ac0fc5b7a206be33f350ae4af6ed25eef61daa17"
+              alt="Monte Fuji no Japão"
+            >
 
             <div class="post-content">
-              <span class="post-date">14/10/2020</span>
-              <h2>Noruega</h2>
-              <p>O país perfeito para ver auroras boreais.</p>
 
-              <a href="">Leia Mais</a>
+              <span class="post-date">
+                14/10/2021
+              </span>
+
+              <h2>
+                Japão
+              </h2>
+
+              <p>
+                Monte Fuji: ponto de referência do Japão.
+              </p>
+
+              <a href="#">
+                Leia Mais
+              </a>
+
             </div>
 
           </article>
 
+
+          <!-- Artigo 5 -->
+
+          <article class="post-card">
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.almadeviajante.com%2Fwp-content%2Fuploads%2Filhas-lofoten-noruega.jpg&f=1&nofb=1&ipt=b273a4e51168a72f482ea763a91f3700799d6dd97ab3693bc3e490f21d0ec8b6"
+              alt="Ilhas Lofoten na Noruega"
+            >
+
+            <div class="post-content">
+
+              <span class="post-date">
+                14/10/2020
+              </span>
+
+              <h2>
+                Noruega
+              </h2>
+
+              <p>
+                O país perfeito para ver auroras boreais.
+              </p>
+
+              <a href="#">
+                Leia Mais
+              </a>
+
+            </div>
+
+          </article>
 
         </div>
 
-        <!-- barra lateral -->
+
+        <!-- =========================
+             BARRA LATERAL
+        ========================== -->
+
         <aside class="side-bar">
+
+          <!-- Fique por dentro -->
+
           <div class="form-container">
-            <h3>Fique por dentro</h3>
+
+            <h3>
+              Fique por dentro
+            </h3>
+
             <p>
-              Receba curadorias exclusivas sobre design e tecnologia
-              diretamente no seu e-mail
+              Receba curadorias exclusivas sobre design
+              e tecnologia diretamente no seu e-mail.
             </p>
 
-            <input type="email" name="email" id="email" />
-            <button class="btn-email">Inscrever-se</button>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Seu melhor e-mail"
+              aria-label="Seu melhor e-mail"
+            >
+
+            <button
+              type="button"
+              class="btn-email"
+            >
+              Inscrever-se
+            </button>
+
           </div>
+
+
+          <!-- Categorias -->
 
           <div class="categories-container">
-            <h3>Categorias</h3>
+
+            <h3>
+              Categorias
+            </h3>
 
             <ul>
+
               <li>
-                <span class="title-category">Design</span>
-                <span class="badge-category">24</span>
+                <span class="title-category">
+                  Design
+                </span>
+
+                <span class="badge-category">
+                  24
+                </span>
               </li>
 
               <li>
-                <span class="title-category">Tecnologia</span>
-                <span class="badge-category">18</span>
+                <span class="title-category">
+                  Tecnologia
+                </span>
+
+                <span class="badge-category">
+                  18
+                </span>
               </li>
 
               <li>
-                <span class="title-category">Carreira</span>
-                <span class="badge-category">12</span>
+                <span class="title-category">
+                  Carreira
+                </span>
+
+                <span class="badge-category">
+                  12
+                </span>
               </li>
+
             </ul>
+
           </div>
+
+
+          <!-- Editor -->
 
           <div class="editor-container">
-            <img src="" alt="Foto do editor chefe" />
-            <h4>Gabriel Lima</h4>
-            <span>Editor Chefe</span>
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fstatic.cinemagia.ro%2Fimg%2Fdb%2Factor%2F02%2F24%2F85%2Fmax-riemelt-713490l.jpg&f=1&nofb=1&ipt=1f2aba8d17b3843da80b1daedcdb2fa700cc4ad79fe2b60531af231545ec1096"
+              alt="Foto do editor-chefe"
+            >
+
+            <h4>
+              Max Riemelt
+            </h4>
+
+            <span>
+              Editor Chefe e Ator
+            </span>
+
             <p>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est
-              quo, laboriosam eveniet impedit amet, a nesciunt explicabo.
+              Nacionalidade Alemão
+              Nascimento 7 de janeiro de 1984 (Berlim, Alemanha)
+              Idade 42 anos.
+              Cansado dos defeitos do meu país, viajo para conhecer os defeitos de outros países (e as belezas também, principalmente).
+
             </p>
+
           </div>
+
         </aside>
 
       </div>
+
     </section>
+
   </main>
 
-  <footer class="site-footer">
+
+  <!-- =========================
+       RODAPÉ
+  ========================== -->
+
+  <footer class="site-footer" id="sobre">
+
     <div class="footer-container">
 
-      <a href="./index.html" class="footer-brand">BlogTech</a>
+      <a
+        href="./index.html"
+        class="footer-brand"
+      >
+        BlogTech
+      </a>
 
       <nav class="footer-nav">
-        <a href="#">Privacidade</a>
-        <a href="#">Termos</a>
-        <a href="#">Contato</a>
+
+        <a href="#">
+          Privacidade
+        </a>
+
+        <a href="#">
+          Termos
+        </a>
+
+        <a href="#">
+          Contato
+        </a>
+
       </nav>
 
-      <p class="footer-copy">© 2026 BlogTech. Todos os direitos reservados.</p>
+      <p class="footer-copy">
+        © 2026 BlogTech. Todos os direitos reservados.
+      </p>
 
     </div>
+
   </footer>
 
-  <!-- Script do Menu -->
+
+  <!-- =========================
+       SCRIPT DO MENU MOBILE
+  ========================== -->
+
   <script>
+
     const menu = document.querySelector(".btn-hamburguer");
     const nav = document.querySelector(".nav-inner");
 
     menu.addEventListener("click", () => {
       nav.classList.toggle("open");
     });
+
   </script>
 
 </body>
+
 </html>
